@@ -1,2 +1,0 @@
-# CPP Programming Tutorial
-
